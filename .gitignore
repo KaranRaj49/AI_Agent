@@ -1,0 +1,11 @@
+.env
+node_modules
+.venv
+.next
+.taste-skill
+docs
+AI Development Team
+# Langraph_Development_Team_Class
+.vscode
+Test
+*.pyc
